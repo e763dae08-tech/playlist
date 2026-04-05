@@ -1,0 +1,115 @@
+#EXTM3U x-tvg-url="https://i.mjh.nz/PlutoTV/br.xml.gz,https://www.open-epg.com/files/brazil1.xml"
+
+
+##############################   Soh_na_Hora_do_Jogo ############################################
+
+
+#EXTINF:-1 tvg-id="ESPN Extra.br" tvg-logo="https://i.postimg.cc/1530LwtS/ball23.gif"  group-title="J O G O S", A
+https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+
+
+#EXTINF:-1 tvg-id=" SporTV.br "  tvg-logo="http://dnt33b.infinityfreeapp.com/apk/img/bola.png"  group-title="J O G O S", B
+https://edge.meusfavoritos.net/live/live/8da448a402c8634124f5d2e0524e56d0/index.m3u8?token=Tkp1h8EM9nSV3LV3CZ48eatQkK2hiW7Jh-qXXhGfuCo&expires=1773877070
+
+#EXTINF:-1 tvg-id=" SporTV2.br"  tvg-logo="https://i.postimg.cc/1530LwtS/ball23.gif"  group-title="J O G O S", C
+https://edge.meusfavoritos.net/live/live/ade2f37b784f0bfacea13f8f6f0a1c67/index.m3u8?token=5dUubGvJc5AEdW5SNUe1hFL64Iu8ZxhRvyGuoRLGin0&expires=1773877534
+
+#EXTINF:-1 tvg-id=" SporTV3.br " tvg-logo="http://dnt33b.infinityfreeapp.com/apk/img/bola.png"  group-title="J O G O S", D
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-dazntv-lgca/playlist.m3u8
+
+#EXTINF:-1 tvg-id=" Premiere Clubes.br " tvg-logo="https://i.postimg.cc/1530LwtS/ball23.gif"  group-title="J O G O S", E
+https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id=" Premiere Clubes.br " tvg-logo="https://i.postimg.cc/1530LwtS/ball23.gif"  group-title="J O G O S", E
+https://video-auth2.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id=" FOX Sports.br "  tvg-logo="http://i.ibb.co/BwVcv6F/fox.png"  group-title="J O G O S", FFOX
+https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id=" ESPN Brasil.br "  tvg-logo="http://i.ibb.co/xXp5qbG/eleven6.png"  group-title="J O G O S", SPORT
+https://edg.meusfavoritos.net/canais3/hls/playlist.php?id=canal1
+
+
+############################   SOUND ##########################
+
+#EXTINF:-1 id="KRONEHITS.ru" tvg-logo="https://i.ibb.co/NLBWKFD/KRONEHITS.jpg" group-title="SOUND", KRONEHITS SD
+https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1228000.m3u8
+
+#EXTINF:-1 id="ocko.ru" tvg-logo="https://i.ibb.co/nLfJw3y/OCKO.png" group-title="SOUND", OCKO SD
+https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/chunklist_b928000.m3u8
+
+#EXTINF:-1 tvg-id="5d93b635b43dd1a399b39eee" tvg-logo="http://dnt33b.infinityfreeapp.com/apk/img/cd.gif" group-title="SOUND", Classic Pan76.7 FM
+https://d6yfbj4xxtrod.cloudfront.net/out/v1/7836eb391ec24452b149f3dc6df15bbd/index_9.m3u8
+
+############################### RADIO #####################################
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XKDj8Qh.png" group-title="SOUND", ALPHA SP
+https://radio901.webnimbus.cloud/radioalpha/icecast.audio?1684249440061
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JHzty7W/baixadossss.jpg" group-title="SOUND", ANTENA 1 SP
+http://antena1.newradio.it/stream2?ext=.mp3
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JHzty7W/baixadossss.jpg" group-title="SOUND", ANTENA 1 RJ
+http://a1rj.streams.com.br:7801/sm
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rt2v7b4/gfhhfdh.jpg"  group-title="SOUND"  , LOVE CLASSICS
+http://strm112.1.fm/loveclassics_mobile_mp3
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mtP4dgB/jp.png" group-title="SOUND", JOVEMPAN FM
+https://d6yfbj4xxtrod.cloudfront.net/out/v1/7836eb391ec24452b149f3dc6df15bbd/index_9.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/V3nZYGm/vcbc.jpg" group-title="SOUND", COCA-COLA
+http://listen.181fm.com:7080/181-power_128k.mp3
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TRVhXGb/mix.jpg" group-title="SOUND", MIX SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_CURITIBAAAC.aac?dist=mix-web-player-radio-ao-vivo&315984.22807694715
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TRVhXGb/mix.jpg" group-title="SOUND", MIX SP II
+https://26583.live.streamtheworld.com/MIXFM_SAOPAULOAAC.aac?dist=mix-web-player-radio-ao-vivo&442815.75080304546
+
+
+############E1vision@##################   CH-TEMP-SPORTS  #############################################
+
+#EXTINF:-1 tvg-id="BandSports.br"  tvg-logo="http://i.ibb.co/F5vww8f/band2.png" group-title="SPORTS", BANDSPORTS
+https://d11ue467dvd6qo.cloudfront.net/playlist/amg01074-fueltv-fueltvbr-samsungbr/cb543d167d6c678c9dd43d60cef048a4f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7251db80148b61299bce8c37683f03409a5e5afba358b1ebb259448b3df5b84a55c12a47e39f43c8821ca6d1d552985e8074a214cf97f182d24182d4f3df986d935c83e5911ce3e25ba18b3b94c89b73309003502c7c66c7d35d7ad35efc2a7053edebc3ff44f216dc8026801a4bd3df46fde542ff58ab06e7cb41b3a8fbdb4d010badcb1b5135a5f1afc88f5da261d49ad08bee4306f0c5157707f96ccd2e2472f0af8c7ceeb28800a3a379053dbd41763448cf7d7dab4ffafc6b9120d8cef79972714f6c3b328748ae95571648b77785c10928504145e2cf1b94c69169396c4b89974d943d2ff98adbcd8f557bfd69150cbc3b9943533885744d6cf521fcad396ea22f1eca606eac1666d602b49304c18af7a94637bcd5c202d86aecbe059bb621a17f335407fca3780c0b1c3380a0364d0378c544f6da85b4245e4ebfa1bf8baa390f0e37135d1b98a2b620e9e9ee1d5d47911d761a377a71b10bd96ed30533700dc10cdca10c34c8461624e8a3304a492ef1ecb4928cc2c554bf1e8b2f9ce0f6baf0050196f36f29e66c23bc97a1bbd6b802f8/8/1920x1080_4716800/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN Brasil.br"  tvg-logo="http://i.ibb.co/wCQmRpz/espn.png" group-title="SPORTS", ESPN 
+
+
+#EXTINF:-1 tvg-id="Premiere Clubes.br" tvg-logo="http://dnt33b.infinityfreeapp.com/apk/img/bola.png" group-title="SPORTS",  Sports1
+https://pop.uniquetv.com.br/uniquesports1/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="ESPN HD.br"  tvg-logo="http://i.ibb.co/mFyQ5Lp/espn3.png" group-title="SPORTS", Sports2
+https://pop.uniquetv.com.br/uniquesports2/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="SporTV.br" tvg-logo="https://i.postimg.cc/dQmgw8sN/spttv.jpg" group-title="SPORTS", RacerBraszil
+https://amg16379-sports7-amg16379c2-tcl-us-4436.playouts.now.amagi.tv/playlist1080.m3u8
+
+#EXTINF:-1 tvg-id="Bloomberg HD.br" tvg-logo="http://i.ibb.co/LQLtkWB/sportv3.png" group-title="SPORTS", Unknow2
+https://candlelightmedia-sparklightlove-3-br.plex.wurl.tv/4300.m3u8
+
+#EXTINF:-1 tvg-id="E!.br" tvg-logo="http://i.ibb.co/yY4wY81/eleven1.png" group-title="SPORTS", NatureTime
+https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/ts-eu-w1-n2/playlist/amg00090-blueantmedia-naturetime-samsungfr/cb543d167d6c678c9dd43d60cef048a4f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7251db80148b61299bce8c37683f03409a5e5afba358b1ebb55d458c64f0e01955c12a47e19f43c8821ca688860f975e8527f511cec4a4de8541d483f3df986d935c83e5911ce3e25ba18b3b94c89b73309003502c7c66c7d35d7ad35efc2a7053edebc3ff44f216dc8026801a4bd3df46fde542ff58ab06e7cb41b3a8fbdb4d010badcb1b5135a5f1afc88f5da261d49ad08bee4306f0c5157707f96ccd2e2472f0af8c7ceeb28800a3a379053dbd41763448cf7d7dab4ffafc6b9120d8cef79972714f6c3b328748ae95571648b77785c10928504145e2cf1b94c69169396c4b89974d943d2ff98adbcd8f557bfd69150cbc3b9943533885744d6cf521fcad396ea22f1eca606eac1666d602b49304c18af7a94637bcd5c202d86aecbe059bb621a17f335407fca3780c0b1c3380a0364d0378c544f6da85b4245e4ebfa1bf8baa390f0e37135d1b98a2b620e9e9ee1d5d47911d761a377a71b10bd96ed30533700dc10cdca10c34c8461624e8a3304a492ef1ecb4928cc2c554bf1c8297a8d94ef3f9e21455bca048c9e5903b2400c5009b41971068/185/1920x1080_4716800/index.m3u8
+
+#EXTINF:-1 id="FOX Channel.br" tvg-logo="http://dnt33b.infinityfreeapp.com/apk/img/desenho.png" group-title="SPORTS",  NOSSOFUTEBOL A
+
+
+#EXTINF:-1 id="Conmebol TV 3.br" tvg-logo="http://dnt33b.infinityfreeapp.com/apk/img/simpsons.png" group-title="SPORTS",  Unknow4
+https://video01.logicahost.com.br/tvideonews/tvideonews/chunklist_w80390088.m3u8
+
+#EXTINF:-1 id="TBS.br" tvg-logo="http://dnt33b.infinityfreeapp.com/apk/img/cd.gif" group-title="SPORTS",  WildEarth
+https://d2f9g9rfw2kx84.cloudfront.net/playlist/amg01290-wildearth-oando/cb543d167d6c678c9dd43d60cef048a4f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7251db80148b61299bce8c37683f03409a5e5afba358b1ebe754168c3af0e31a55c12a47e09f43c8821ca6d2dd08cf5e8323f3419992f2ddd343838ff3df986d935c83e5911ce3e25ba18b3b94c89b73309003502c7c66c7d35d7ad35efc2a7053edebc3ff44f216dc8026801a4bd3df46fde542ff58ab06e7cb41b3a8fbdb4d010badcb1b5135a5f1afc88f5da261d49ad08bee4306f0c5157707f96ccd2e2472f0af8c7ceeb28800a3a379053dbd41763448cf7d7dab4ffafc6b9120d8cef79972714f6c3b328748ae95571648b77785c10928504145e2cf1b94c69169396c4b89974d943d2ff98adbcd8f557bfd69150cbc3b9943533885744d6cf521fcad396ea22f1eca606eac1666d602b49304c18af7a94637bcd5c202d86aecbe059bb621a17f335407fca3780c0b1c3380a0364d0378c544f6da85b4245e4ebfa1bf8baa390f0e37135d1b98a2b620e9e9ee1d5d47911d761a377a71b10bd96ed30533700dc10cdca10c34c8461624e8a3304a492ef1ecb4928cc2c554bf1c829ea9d94ef1fbe214559a2e670ba4e6c3144a0458b2b902be4e/114/1920x1080_4716800/index.m3u8
+
+#EXTINF:-1 id="Syfy.br" tvg-logo="http://dnt33b.infinityfreeapp.com/apk/img/cd.gif" group-title="SPORTS",  NOSSOFUTEBOL D
+https://amogonetworx-grjngo-1-eu.plex.wurl.tv/4300.m3u8
+
+#EXTINF:-1 tvg-id="SporTV2.br" tvg-logo="http://i.ibb.co/LQLtkWB/sportv3.png" group-title="SPORTS", Sportv5
+https://amogonetworx-grjngo-2-eu.plex.wurl.tv/4300.m3u8
+
+#EXTINF:-1 tvg-id="SporTV2.br" tvg-logo="http://i.ibb.co/LQLtkWB/sportv3.png" group-title="SPORTS", Sportv8
+https://stmv1.srvif.com/channel80s/channel80s/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SporTV2.br" tvg-logo="http://i.ibb.co/LQLtkWB/sportv3.png" group-title="SPORTS", Sportv5
+https://stmv2.painelvideocast.com.br/movies1/movies1/chunklist_w543522291.m3u8
+
